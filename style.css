@@ -69,7 +69,7 @@ article {
  height: 600px;
  }
 
- article a {
+ article .integritet a {
     color:  #120b24;
     font-family: sans-serif;
  }
